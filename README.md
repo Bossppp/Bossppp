@@ -6,7 +6,7 @@
 
 Hi, I'm **Boss**, a Computer Engineering and Digital Technology (CEDT) student at Chulalongkorn University, 2024 to 2028. I work across data, DevOps and AI automation.
 
-<img src="./assets/stats.svg" width="100%" alt="44 commits, 4 pull requests, 2 stars, best streak 2 days" />
+<img src="./assets/stats.svg" width="100%" alt="201 commits, 32 pull requests, 2 stars, best streak 8 days" />
 
 ### `> EXPERIENCE`
 
@@ -40,9 +40,9 @@ SQL · Gemini API · n8n · MCP · Databricks · Proxmox VE · Tailscale
 
 ### `> ACTIVITY`
 
-<img src="./assets/activity.svg" width="100%" alt="Contribution calendar: 50 public contributions in the last year" />
+<img src="./assets/activity.svg" width="100%" alt="Contribution calendar: 250 contributions in the last year" />
 
-<sub>Public GitHub activity for the 12 months to 25 Dec 2026.</sub>
+<sub>GitHub activity, public and private, for the 12 months to 25 Dec 2026.</sub>
 
 **Off GitHub:** MC and activity staff at Vishnu Camp (2025) · Invigilation staff at ICPC Thailand (2024)
 
