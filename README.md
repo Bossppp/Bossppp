@@ -4,23 +4,31 @@
 
 ### `> ABOUT`
 
-Hi, I'm **Boss**, a Computer Engineering and Digital Technology (CEDT) student at Chulalongkorn University, interested in machine learning and robotics. I also work across software, DevOps and AI automation.
+Hi, I'm **Boss**, a Computer Engineering and Digital Technology (CEDT) student at Chulalongkorn University, 2024 to 2028. I work across data, DevOps and AI automation.
 
-![CEDT Engineer](https://raw.githubusercontent.com/CEDT-Chula/For-The-Cedt-Badge/main/badges/cedt-engineer.svg)
-![Nisit Chula](https://raw.githubusercontent.com/CEDT-Chula/For-The-Cedt-Badge/main/badges/nisit-chula.svg)
+<img src="./assets/stats.svg" width="100%" alt="44 commits, 4 pull requests, 2 stars, best streak 2 days" />
+
+### `> EXPERIENCE`
+
+<p align="center">
+  <img src="./assets/skyict.svg" width="49%" alt="SKY ICT: Solution and Delivery Engineer Intern, May to July 2026" />
+  <img src="./assets/inteltion.svg" width="49%" alt="Inteltion: Data Engineer Intern, May to July 2025" />
+</p>
 
 ### `> PROJECTS`
 
 <p align="center">
-  <a href="https://github.com/Bossppp/huangjao"><img src="./assets/huangjao.svg" width="49%" alt="Huangjao: TB screening questionnaire" /></a>
+  <a href="https://github.com/Bossppp/huangjao"><img src="./assets/huangjao.svg" width="49%" alt="Huangjao: TB screening app, top 21 of 200 teams" /></a>
+  <a href="https://bosspee.com"><img src="./assets/homelab.svg" width="49%" alt="Homelab: self-hosted network with no open ports" /></a>
+  <a href="https://github.com/Bossppp/Salmon-Fortune"><img src="./assets/salmon.svg" width="49%" alt="Salmon Fortune: horoscope app with AI personas" /></a>
   <a href="https://github.com/Bossppp/interncedt-scraper"><img src="./assets/interncedt.svg" width="49%" alt="CEDT Internships: every opening on one searchable page" /></a>
-  <a href="https://github.com/Bossppp/Salmon-Fortune"><img src="./assets/salmon.svg" width="49%" alt="Salmon Fortune: a fortune app made in 10 days" /></a>
-  <a href="https://github.com/Bossppp/fe-project-2024-2-concern-but-complete"><img src="./assets/hotel.svg" width="49%" alt="Hotel Booking: front-end course term project" /></a>
 </p>
 
 ### `> SKILLS`
 
-[![Python, TypeScript, JavaScript, C++, HTML, CSS, Next.js and Docker](https://skillicons.dev/icons?i=python,ts,js,cpp,html,css,nextjs,docker)](https://skillicons.dev)
+[![Python, TypeScript, JavaScript, Bash, C++, Next.js, Docker, GitHub Actions, Nginx, Linux, Azure and Cloudflare](https://skillicons.dev/icons?i=python,ts,js,bash,cpp,nextjs,docker,githubactions,nginx,linux,azure,cloudflare)](https://skillicons.dev)
+
+SQL · Gemini API · n8n · MCP · Databricks · Proxmox VE · Tailscale
 
 ### `> OFF DUTY`
 
@@ -29,6 +37,14 @@ Hi, I'm **Boss**, a Computer Engineering and Digital Technology (CEDT) student a
 ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white)
 ![Apple](https://img.shields.io/badge/Apple-%23000000.svg?style=for-the-badge&logo=apple&logoColor=white)
 ![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
+
+### `> ACTIVITY`
+
+<img src="./assets/activity.svg" width="100%" alt="Contribution calendar: 50 public contributions in the last year" />
+
+<sub>Public GitHub activity for the 12 months to 25 Dec 2026.</sub>
+
+**Off GitHub:** MC and activity staff at Vishnu Camp (2025) · Invigilation staff at ICPC Thailand (2024)
 
 ### `> CONTACT`
 
