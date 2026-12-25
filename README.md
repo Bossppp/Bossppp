@@ -1,37 +1,35 @@
-<h1 align="center">Hello World</h1>
-<h2 align="center">Welcome to BossPPP world</h1>
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="BOSSPPP: a pixel robot runs across a sunrise collecting PY, TS, JS, SQL, C++ and Docker" />
+</p>
 
-#### I'm computer engineering student who intersting in machinelearning and robotic
-![MyCedtBadge](https://raw.githubusercontent.com/CEDT-Chula/For-The-Cedt-Badge/main/badges/cedt-engineer.svg)
-![](https://raw.githubusercontent.com/CEDT-Chula/For-The-Cedt-Badge/main/badges/nisit-chula.svg)
+### `> ABOUT`
 
-### My Skill
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,python,cpp)](https://skillicons.dev)
-  
+Hi, I'm **Boss**, a Computer Engineering and Digital Technology (CEDT) student at Chulalongkorn University, interested in machine learning and robotics. I also work across software, DevOps and AI automation.
 
-### I'm Apple Ecosystem
-![Apple](https://img.shields.io/badge/Apple-%23000000.svg?style=for-the-badge&logo=apple&logoColor=white)
+![CEDT Engineer](https://raw.githubusercontent.com/CEDT-Chula/For-The-Cedt-Badge/main/badges/cedt-engineer.svg)
+![Nisit Chula](https://raw.githubusercontent.com/CEDT-Chula/For-The-Cedt-Badge/main/badges/nisit-chula.svg)
 
+### `> PROJECTS`
 
+<p align="center">
+  <a href="https://github.com/Bossppp/huangjao"><img src="./assets/huangjao.svg" width="49%" alt="Huangjao: TB screening questionnaire" /></a>
+  <a href="https://github.com/Bossppp/interncedt-scraper"><img src="./assets/interncedt.svg" width="49%" alt="CEDT Internships: every opening on one searchable page" /></a>
+  <a href="https://github.com/Bossppp/Salmon-Fortune"><img src="./assets/salmon.svg" width="49%" alt="Salmon Fortune: a fortune app made in 10 days" /></a>
+  <a href="https://github.com/Bossppp/fe-project-2024-2-concern-but-complete"><img src="./assets/hotel.svg" width="49%" alt="Hotel Booking: front-end course term project" /></a>
+</p>
 
-### In love with
-![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
+### `> SKILLS`
 
-![](https://media1.tenor.com/m/JDV9WN1QC3kAAAAC/future-internet.gif)
+[![Python, TypeScript, JavaScript, C++, HTML, CSS, Next.js and Docker](https://skillicons.dev/icons?i=python,ts,js,cpp,html,css,nextjs,docker)](https://skillicons.dev)
 
-### Gaming on
-![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)![](https://steamcommunity.com/profiles/76561198160545571)
+### `> OFF DUTY`
+
+![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
 ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white)
 ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white)
+![Apple](https://img.shields.io/badge/Apple-%23000000.svg?style=for-the-badge&logo=apple&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
 
+### `> CONTACT`
 
-
-**Contract!**
-
-![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)
-![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)
-![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)
-
-Email: peerawit_boss@hotmail.com
-
-
+[bosspee.com](https://bosspee.com) · [LinkedIn](https://www.linkedin.com/in/peerawit-seemamahawong-65518a340/) · [peerawit_boss@hotmail.com](mailto:peerawit_boss@hotmail.com)
