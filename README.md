@@ -1,37 +1,51 @@
-<h1 align="center">Hello World</h1>
-<h2 align="center">Welcome to BossPPP world</h1>
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="BOSSPPP: a pixel robot runs across a sunrise collecting PY, TS, JS, SQL, C++ and Docker" />
+</p>
 
-#### I'm computer engineering student who intersting in machinelearning and robotic
-![MyCedtBadge](https://raw.githubusercontent.com/CEDT-Chula/For-The-Cedt-Badge/main/badges/cedt-engineer.svg)
-![](https://raw.githubusercontent.com/CEDT-Chula/For-The-Cedt-Badge/main/badges/nisit-chula.svg)
+### `> ABOUT`
 
-### My Skill
-[![My Skills](https://skillicons.dev/icons?i=js,html,css,python,cpp)](https://skillicons.dev)
-  
+Hi, I'm **Boss**, a Computer Engineering and Digital Technology (CEDT) student at Chulalongkorn University, 2024 to 2028. I work across data, DevOps and AI automation.
 
-### I'm Apple Ecosystem
-![Apple](https://img.shields.io/badge/Apple-%23000000.svg?style=for-the-badge&logo=apple&logoColor=white)
+<img src="./assets/stats.svg" width="100%" alt="201 commits, 32 pull requests, 2 stars, best streak 8 days" />
 
+### `> EXPERIENCE`
 
+<p align="center">
+  <img src="./assets/skyict.svg" width="49%" alt="SKY ICT: Solution and Delivery Engineer Intern, May to July 2026" />
+  <img src="./assets/inteltion.svg" width="49%" alt="Inteltion: Data Engineer Intern, May to July 2025" />
+</p>
 
-### In love with
-![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
+### `> PROJECTS`
 
-![](https://media1.tenor.com/m/JDV9WN1QC3kAAAAC/future-internet.gif)
+<p align="center">
+  <a href="https://github.com/Bossppp/huangjao"><img src="./assets/huangjao.svg" width="49%" alt="Huangjao: TB screening app, top 21 of 200 teams" /></a>
+  <a href="https://bosspee.com"><img src="./assets/homelab.svg" width="49%" alt="Homelab: self-hosted network with no open ports" /></a>
+  <a href="https://github.com/Bossppp/Salmon-Fortune"><img src="./assets/salmon.svg" width="49%" alt="Salmon Fortune: horoscope app with AI personas" /></a>
+  <a href="https://github.com/Bossppp/interncedt-scraper"><img src="./assets/interncedt.svg" width="49%" alt="CEDT Internships: every opening on one searchable page" /></a>
+</p>
 
-### Gaming on
-![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)![](https://steamcommunity.com/profiles/76561198160545571)
+### `> SKILLS`
+
+[![Python, TypeScript, JavaScript, Bash, C++, Next.js, Docker, GitHub Actions, Nginx, Linux, Azure and Cloudflare](https://skillicons.dev/icons?i=python,ts,js,bash,cpp,nextjs,docker,githubactions,nginx,linux,azure,cloudflare)](https://skillicons.dev)
+
+SQL · Gemini API · n8n · MCP · Databricks · Proxmox VE · Tailscale
+
+### `> OFF DUTY`
+
+![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
 ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white)
 ![EA](https://img.shields.io/badge/ea-%23000000.svg?style=for-the-badge&logo=ea&logoColor=white)
+![Apple](https://img.shields.io/badge/Apple-%23000000.svg?style=for-the-badge&logo=apple&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
 
+### `> ACTIVITY`
 
+<img src="./assets/activity.svg" width="100%" alt="Contribution calendar: 250 contributions in the last year" />
 
-**Contract!**
+<sub>GitHub activity, public and private, for the 12 months to 25 Dec 2026.</sub>
 
-![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)
-![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)
-![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)
+**Off GitHub:** MC and activity staff at Vishnu Camp (2025) · Invigilation staff at ICPC Thailand (2024)
 
-Email: peerawit_boss@hotmail.com
+### `> CONTACT`
 
-
+[bosspee.com](https://bosspee.com) · [LinkedIn](https://www.linkedin.com/in/peerawit-seemamahawong-65518a340/) · [peerawit_boss@hotmail.com](mailto:peerawit_boss@hotmail.com)
