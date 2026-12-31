@@ -42,7 +42,7 @@ SQL · Gemini API · n8n · MCP · Databricks · Proxmox VE · Tailscale
 
 <img src="./assets/activity.svg" width="100%" alt="Contribution calendar: 260 contributions in the last year" />
 
-<sub>GitHub activity, public and private, for the 12 months to 30 Dec 2026.</sub>
+<sub>GitHub activity, public and private, for the 12 months to 31 Dec 2026.</sub>
 
 **Off GitHub:** MC and activity staff at Vishnu Camp (2025) · Invigilation staff at ICPC Thailand (2024)
 
